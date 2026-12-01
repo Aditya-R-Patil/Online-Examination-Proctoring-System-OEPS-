@@ -1,0 +1,9 @@
+FROM alpine:3.18
+
+# Install Python 3, OpenJDK 17 JRE/JDK, and G++ build toolchain
+RUN apk add --no-cache python3 openjdk17 g++ libstdc++ && \
+    addgroup -g 1001 sandbox && adduser -D -u 1001 -G sandbox sandbox
+
+USER sandbox
+WORKDIR /tmp
+CMD ["sh"]

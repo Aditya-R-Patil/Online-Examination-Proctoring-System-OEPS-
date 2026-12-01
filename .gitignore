@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Private storage: Student College IDs (non-public)
+server/storage/college_ids/*
+!server/storage/college_ids/.gitkeep
+
+# Build outputs
+client/dist/
+client/build/
+server/dist/
+
+# Logs and runtime artifacts
+*.log
+logs/
+tmp/
+temp/
+
+# Operating system and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
